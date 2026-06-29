@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3en003/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 資福等齊天醫十三科治病一宗
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3en003.xml
+hash: sha256:78eb53e9939d6d58920c3940d4afad7ddd6b1b703a42c6c9cf63dcf65c6c935d
