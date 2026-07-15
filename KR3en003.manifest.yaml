@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3en003/v1
 canonical_location: https://kanripo.org/bkk/KR3en003/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 資福等齊天醫十三科治病一宗
   identifiers:
@@ -20,4 +20,4 @@ assets:
     filename: KR3en003_001.yaml
     hash: sha256:78eb53e9939d6d58920c3940d4afad7ddd6b1b703a42c6c9cf63dcf65c6c935d
 table_of_contents: []
-hash: sha256:69ce9b1685e43ac6b743f0493252ef6da6564e1a0b814f232f05eda098961552
+hash: sha256:3d1239f8bc0d3ab7d6aa8bb6e48375e91917ec50404656308312f87db7f616d4
